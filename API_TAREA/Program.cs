@@ -4,15 +4,15 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy("PermitirTodo", policy =>
     {
-        policy.AllowAnyOrigin()   // Permite cualquier dominio (tu HTML local)
-              .AllowAnyMethod()   // Permite GET, POST, PUT, DELETE, etc.
-              .AllowAnyHeader();  // Permite cualquier cabecera
+        policy.AllowAnyOrigin()   // Permite cualquier dominio 
+              .AllowAnyMethod()   
+              .AllowAnyHeader();  
     });
 });
 
 
 // Add services to the container.
-
+builder.WebHost.UseUrls("http://localhost:3005");  // Puerto fijo
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();

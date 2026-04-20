@@ -6,13 +6,38 @@
   },
   "servers": [
     {
-      "url": "https://localhost:7023"
-    },
-    {
-      "url": "http://localhost:5292"
+      "url": "http://localhost:3005"
     }
   ],
   "paths": {
+    "/api/Buscar": {
+      "get": {
+        "tags": [
+          "Buscar"
+        ],
+        "parameters": [
+          {
+            "name": "termino",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "categoria",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/Saludo": {
       "get": {
         "tags": [
@@ -69,6 +94,9 @@
     }
   },
   "tags": [
+    {
+      "name": "Buscar"
+    },
     {
       "name": "Saludo"
     }

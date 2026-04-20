@@ -1,5 +1,26 @@
 [
   {
+    "ContainingType": "API_TAREA.Controllers.BuscarController",
+    "Method": "Get",
+    "RelativePath": "api/Buscar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "termino",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "categoria",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "API_TAREA.Controllers.SaludoController",
     "Method": "EnviarSaludo",
     "RelativePath": "Saludo",
