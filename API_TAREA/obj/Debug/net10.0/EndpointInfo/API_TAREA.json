@@ -13,38 +13,29 @@
     }
   ],
   "paths": {
-    "/WeatherForecast": {
+    "/Saludo": {
       "get": {
         "tags": [
-          "WeatherForecast"
+          "Saludo"
         ],
-        "operationId": "GetWeatherForecast",
+        "operationId": "Saludo",
         "responses": {
           "200": {
             "description": "OK",
             "content": {
               "text/plain": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/WeatherForecast"
-                  }
+                  "$ref": "#/components/schemas/Saludo"
                 }
               },
               "application/json": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/WeatherForecast"
-                  }
+                  "$ref": "#/components/schemas/Saludo"
                 }
               },
               "text/json": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/WeatherForecast"
-                  }
+                  "$ref": "#/components/schemas/Saludo"
                 }
               }
             }
@@ -55,34 +46,23 @@
   },
   "components": {
     "schemas": {
-      "WeatherForecast": {
+      "Saludo": {
         "type": "object",
         "properties": {
-          "date": {
-            "type": "string",
-            "format": "date"
+          "mensaje": {
+            "type": "string"
           },
-          "temperatureC": {
-            "pattern": "^-?(?:0|[1-9]\\d*)$",
-            "type": [
-              "integer",
-              "string"
-            ],
-            "format": "int32"
+          "estudiantes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           },
-          "temperatureF": {
-            "pattern": "^-?(?:0|[1-9]\\d*)$",
-            "type": [
-              "integer",
-              "string"
-            ],
-            "format": "int32"
+          "universidad": {
+            "type": "string"
           },
-          "summary": {
-            "type": [
-              "null",
-              "string"
-            ]
+          "unidad": {
+            "type": "string"
           }
         }
       }
@@ -90,7 +70,7 @@
   },
   "tags": [
     {
-      "name": "WeatherForecast"
+      "name": "Saludo"
     }
   ]
 }

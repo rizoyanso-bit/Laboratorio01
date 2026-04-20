@@ -32,3 +32,4 @@ C:\Users\Rizo\Desktop\TAREA API\BACK\API_TAREA\API_TAREA\obj\Debug\net10.0\refin
 C:\Users\Rizo\Desktop\TAREA API\BACK\API_TAREA\API_TAREA\obj\Debug\net10.0\API_TAREA.pdb
 C:\Users\Rizo\Desktop\TAREA API\BACK\API_TAREA\API_TAREA\obj\Debug\net10.0\API_TAREA.genruntimeconfig.cache
 C:\Users\Rizo\Desktop\TAREA API\BACK\API_TAREA\API_TAREA\obj\Debug\net10.0\ref\API_TAREA.dll
+C:\Users\Rizo\Desktop\TAREA API\BACK\API_TAREA\API_TAREA\obj\Debug\net10.0\API_TAREA.sourcelink.json
