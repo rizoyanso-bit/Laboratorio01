@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "xKoD4WTS8MA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Rizo\\Desktop\\TAREA API\\BACK\\API_TAREA\\API_TAREA\\API_TAREA.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Rizo\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.6\\microsoft.aspnetcore.openapi.10.0.6.nupkg.sha512",
+    "C:\\Users\\Rizo\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
